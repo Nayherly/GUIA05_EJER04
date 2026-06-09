@@ -1,0 +1,26 @@
+{
+  "name": "guia05_ejer04",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+"test:coverage": "jest --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nayherly/GUIA05_EJER04.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nayherly/GUIA05_EJER04/issues"
+  },
+  "homepage": "https://github.com/Nayherly/GUIA05_EJER04#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
